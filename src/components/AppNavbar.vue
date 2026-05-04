@@ -26,7 +26,7 @@ const isOpen = ref(false);
                 </div>
             </a>
             <!-- Desktop menu -->
-            <ul>
+            <ul class="hidden md:flex">
                 <li class="flex gap-10 text-gray-500 font-medium dark:text-white">
                     <a href="" class="transition hover:text-indigo-600">Dashboard</a>
                     <a href="" class="transition hover:text-indigo-600">Course</a>
@@ -35,7 +35,7 @@ const isOpen = ref(false);
                 </li>
             </ul>
             <!-- container Profile + Student -->
-            <div class="flex gap-3 items-center px-2 py-1 border border-gray-300 rounded-2xl shadow-sm cursor-pointer select-none
+            <div class="hidden md:flex gap-3 items-center px-2 py-1 border border-gray-300 rounded-2xl shadow-sm cursor-pointer select-none
                 transition hover:border-indigo-600"
                 @click="isOpen = !isOpen">
                 <div class="bg-indigo-200 h-8 w-8 p-1 rounded-4xl text-center text-indigo-800 font-bold">ST</div>

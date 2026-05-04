@@ -38,7 +38,7 @@ function openToast(){
             <p class="text-gray-400">Review your course progress and assignment status.</p>
         </div>
         <!--All cards -->
-        <div class="mt-5 grid grid-cols-2 gap-10">
+        <div class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-10">
             <!-- card -->
             <div v-for="course in courses"
             class="border border-gray-300 p-5 rounded-2xl flex flex-col gap-3 dark:text-white">

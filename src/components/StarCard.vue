@@ -14,7 +14,7 @@
         </div>
     </div>
     <!-- container for stack -->
-    <div class="mt-10 mx-6 gap-10 grid grid-cols-4">
+    <div class="mt-10 mx-6 gap-10 grid grid-cols-2 md:grid-cols-4">
         <div class="min-h-24 border border-gray-300 rounded-2xl pl-5 flex flex-col justify-center shadow-md
         transition hover:-translate-y-1
         dark:bg-indigo-300">
